@@ -34,7 +34,7 @@ If the `vlive_storefront_readiness_check` tool is available and they give their 
 
 ## 5. After sign-up
 
-Once they have an account, they can connect this plugin's connector and sign in (see the connect-and-sign-in skill).
+Once they have an account, they can sign in to this plugin's connector (see the connect-and-sign-in skill). Setup steps for each assistant, and fixes for common problems, are at https://verifylive.net/ai-connector.
 
 ## Don't
 
