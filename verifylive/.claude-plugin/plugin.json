@@ -10,6 +10,18 @@
   },
   "homepage": "https://verifylive.net/ai-connector",
   "license": "UNLICENSED",
-  "keywords": ["fraud prevention", "chargebacks", "verified reviews", "ecommerce", "shopify", "stripe", "square"],
-  "privacyPolicyUrl": "https://verifylive.net/privacy"
+  "keywords": [
+    "fraud prevention",
+    "chargebacks",
+    "verified reviews",
+    "ecommerce",
+    "shopify",
+    "stripe",
+    "square"
+  ],
+  "privacyPolicyUrl": "https://verifylive.net/privacy",
+  "repository": "https://github.com/VerifyLive741/verifylive-plugin",
+  "documentationUrl": "https://verifylive.net/ai-connector",
+  "supportUrl": "https://verifylive.net/contact",
+  "termsOfServiceUrl": "https://verifylive.net/terms"
 }
