@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "verifylive": {
+      "type": "http",
+      "url": "https://api.verifylive.net/api/v1/mcp-client"
+    }
+  }
+}

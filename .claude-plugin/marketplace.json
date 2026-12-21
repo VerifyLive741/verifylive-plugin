@@ -1,0 +1,17 @@
+{
+  "name": "verifylive",
+  "owner": {
+    "name": "VerifyLive",
+    "email": "hello@verifylive.net"
+  },
+  "metadata": {
+    "description": "VerifyLive in your AI assistant: fraud and fake-review protection for online stores."
+  },
+  "plugins": [
+    {
+      "name": "verifylive",
+      "source": "./verifylive",
+      "description": "Check what needs your attention, your plan and usage, one order's result, and verified reviews. New stores can compare plans and get started."
+    }
+  ]
+}
