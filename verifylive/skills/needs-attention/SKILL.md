@@ -16,4 +16,4 @@ For a scheduled check-in, keep it to two or three lines unless something needs a
 ## Don't
 
 - Don't invent orders, counts or trends the tool didn't return.
-- The connector is read-only. To act on an order, the merchant uses their store's admin (Shopify, Stripe or Square).
+- The connector cannot change orders. To act on an order, the merchant uses their store's admin (Shopify, Stripe or Square).

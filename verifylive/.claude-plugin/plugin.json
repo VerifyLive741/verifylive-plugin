@@ -1,8 +1,8 @@
 {
   "name": "verifylive",
   "displayName": "VerifyLive",
-  "version": "1.1.0",
-  "description": "Fraud and fake-review protection for online stores. Check what needs your attention, your plan and usage, one order's result, and verified reviews. New stores can compare plans and get started. Read-only: it cannot change an order or move money.",
+  "version": "1.1.1",
+  "description": "Fraud and fake-review protection for online stores. Check what needs your attention, your plan and usage, one order's result, and verified reviews. New stores can compare plans and get started. It cannot change an order or move money. One tool writes: Verify review records a review proof in your VerifyLive account, after you confirm.",
   "author": {
     "name": "VerifyLive",
     "email": "hello@verifylive.net",

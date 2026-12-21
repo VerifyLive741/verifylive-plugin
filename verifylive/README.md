@@ -15,15 +15,15 @@ VerifyLive protects online stores from fraud and fake reviews. This plugin bring
 
 | Tool | What it does |
 |---|---|
-| `vlive_needs_attention` | Orders held or stopped, this month's usage, and open items. Read-only. |
-| `vlive_plan_status` | Your plan and its included orders. Read-only. |
-| `vlive_capabilities` | What your plan includes. Read-only. |
-| `vlive_seller_connection` | Whether a Stripe or Square account is connected. Read-only. |
-| `vlive_order_decision` | VerifyLive's result for one order, with reasons. Read-only. |
-| `vlive_verify_review` | Checks a review against a real purchase and records a proof. |
-| `vlive_review_proof` | Looks up a review proof. Read-only. |
-| `vlive_review_usage` | This month's review proofs. Read-only. |
-| `vlive_help`, `vlive_route` | Product help, and which tool answers a question. Read-only. |
+| `vlive_needs_attention` | Orders held or stopped, this month's usage, and open items. |
+| `vlive_plan_status` | Your plan and its included orders. |
+| `vlive_capabilities` | What your plan includes. |
+| `vlive_seller_connection` | Whether a Stripe or Square account is connected. |
+| `vlive_order_decision` | VerifyLive's result for one order, with reasons. |
+| `vlive_verify_review` | Checks a review against a real purchase and **writes** a review proof to your VerifyLive account. The assistant asks you first. |
+| `vlive_review_proof` | Looks up a review proof. |
+| `vlive_review_usage` | This month's review proofs. |
+| `vlive_help`, `vlive_route` | Product help, and which tool answers a question. |
 
 **Skills:** get-started, connect-and-sign-in, needs-attention, plan-and-usage, order-lookup and verified-reviews.
 
@@ -37,6 +37,8 @@ VerifyLive protects online stores from fraud and fake reviews. This plugin bring
 
 ## What it sends, and where
 
-Everything goes only to `https://api.verifylive.net`, run by VerifyLive LLC. The plugin has no hooks or scripts and runs nothing on your computer. VerifyLive receives only what the assistant sends to these tools, never your conversation. The connector reads only your own store's data. It cannot change an order, respond to a dispute or move money.
+Everything goes only to `https://api.verifylive.net`, run by VerifyLive LLC. The plugin has no hooks or scripts and runs nothing on your computer. VerifyLive receives only what the assistant sends to these tools, never your conversation. The connector works only with your own store's data. It cannot change an order, respond to a dispute or move money.
+
+**What it writes:** one tool, `vlive_verify_review`, writes a review proof to your VerifyLive account. The proof holds hashed links to the review, order and customer, plus the result, and anyone with the proof id can check it on a public page that shows no personal data. Every other tool only looks things up. No tool sends email or messages.
 
 Privacy: https://verifylive.net/privacy · Terms: https://verifylive.net/terms · Help: https://verifylive.net/ai-connector · Support: support@verifylive.net
